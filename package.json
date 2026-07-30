@@ -1,0 +1,17 @@
+{
+  "name": "4-projetoaccounts",
+  "version": "1.0.0",
+  "description": "Primeiro projeto CLI",
+  "license": "ISC",
+  "author": "Luccas Santos - Yzk157",
+  "type": "commonjs",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "node app.js"
+  },
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "inquirer": "^14.0.2"
+  }
+}
